@@ -1,0 +1,9 @@
+bin/
+models/
+node/
+SillyTavern/
+logs/
+config.env
+*.part
+*.zip
+*.tar.gz
